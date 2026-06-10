@@ -1,0 +1,35 @@
+.add-task {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.add-task input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: var(--radius);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.add-task input:focus {
+  border-color: var(--primary);
+}
+
+.add-task button {
+  padding: 10px 20px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.add-task button:hover {
+  opacity: 0.85;
+}
